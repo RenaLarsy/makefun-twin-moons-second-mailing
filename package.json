@@ -1,0 +1,1 @@
+{"description":"Postcards from the Twin Moons: Second Mailing — a procedural spot-the-difference game (12 postcards, 120 differences).","license":"MIT","name":"twin-moons-second-mailing","private":true,"scripts":{"dossier":"node main.ts","serve":"python3 -m http.server 8000 --directory game"},"type":"module","version":"1.0.0"}
